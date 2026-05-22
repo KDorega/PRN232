@@ -1,0 +1,6 @@
+@BindingValidationRouting_HostAddress = http://localhost:5220
+
+GET {{BindingValidationRouting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

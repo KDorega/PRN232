@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BindingValidationRouting", "BindingValidationRouting\BindingValidationRouting.csproj", "{04D2A07D-1694-445F-96BF-544F45D83BCC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04D2A07D-1694-445F-96BF-544F45D83BCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D2A07D-1694-445F-96BF-544F45D83BCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D2A07D-1694-445F-96BF-544F45D83BCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D2A07D-1694-445F-96BF-544F45D83BCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B70806D-4583-4DEA-BAB7-619C6C047A20}
+	EndGlobalSection
+EndGlobal
